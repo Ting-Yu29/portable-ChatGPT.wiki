@@ -7,7 +7,7 @@
 5. Play .wav/mp3 to Speaker<br>
 <br>
 
-#2. Development Board Introduction
+# 2. Development Board Introduction
 
 # 3. Product Features
 
